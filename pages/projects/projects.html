@@ -61,12 +61,13 @@
         <p>The Careers workflow lets HR add, amend or remove vacancy information through Google Sheets.</p>
       </article>
       <article class="card">
-        <h2>IDPJ Analytics &amp; Editorial Workflow Enhancements</h2>
-        <p>Volunteer development for the Infectious Disease Policy Journal. The project brought traffic reporting into Open Journal Systems and addressed issues in the mobile administration panel and article submission workflow.</p>
-        <p>I built a custom PHP plugin for OJS 3.5 with role-based access, date filters, traffic charts, a geographic view, CSV export and Print/PDF. I used Firefox Developer Tools to diagnose the mobile layout and added collapsible navigation through OJS hooks while preserving the desktop layout and core files.</p>
-        <p>I made the abstract or executive summary optional, integrated a live word count using the TinyMCE API and simplified the document upload choices. I checked the changes with an internal test submission and incorporated stakeholder feedback.</p>
-        <p>The journal team reviewed the dashboard and submission changes. Article-level reporting can be assessed more fully once the first articles are published.</p>
-        <p>Tools: OJS 3.5, PHP, JavaScript, CSS, TinyMCE and Firefox Developer Tools.</p>
+        <h2>IDPJ — Analytics Dashboard, Responsive Administration &amp; Editorial Workflow Development</h2>
+        <p><strong>Overview.</strong> Volunteer development work for the Infectious Disease Policy Journal on Open Journal Systems 3.5.</p>
+        <p><strong>Problem.</strong> The journal needed a way to review traffic in OJS. On narrow screens the administration sidebar left little room for content. The author submission form needed clearer instructions, document choices and a visible word count.</p>
+        <p><strong>Technical approach.</strong> I built a generic PHP plugin and used OJS hooks to integrate the dashboard and load targeted CSS and JavaScript. I diagnosed the mobile layout with Firefox Developer Tools and implemented collapsible navigation. I used TinyMCE events to update the live word count and MutationObserver to handle controls rendered dynamically.</p>
+        <p><strong>Features and UX.</strong> The private dashboard provides role-based access, date filters, a traffic chart, geographic visualisation, CSV export and Print/PDF. The mobile administration layout gives more space to the main content. The submission workflow offers an optional abstract or executive summary, a live word count and clearer upload choices. Existing submission selections were preserved.</p>
+        <p><strong>Technologies.</strong> PHP, OJS 3.5, JavaScript, CSS, TinyMCE, SVG, JSON and Firefox Developer Tools.</p>
+        <p><strong>Testing and results.</strong> I checked the layouts and ran an internal test submission. The journal team reviewed the dashboard and confirmed the submission changes. A subsequent OJS notification recorded a real submission. Article-level analytics will be assessed further after the first publications.</p>
         <p><a href="https://idpj.org/">Visit the journal’s public website</a></p>
       </article>
       <article class="card">
